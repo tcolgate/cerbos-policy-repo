@@ -39,6 +39,7 @@ resourcePolicy:
               - expr: request.resource.attr.ownerId == request.principal.id
               - expr: request.resource.attr.ownerId == "geoff capes"
               - expr: request.resource.attr.ownerId == "mr strong"
+              - expr: request.resource.attr.ownerId == "deven"
 
     # Only the owner of the resource can update or delete it
     - actions:
